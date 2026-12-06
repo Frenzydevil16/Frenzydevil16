@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/FRENZY_GAMES-INDIE_GAME_DEV-9333EA?style=for-the-badge&labelColor=0D061C&logo=godotengine&logoColor=F0ABFC" alt="Frenzy Games – Indie Game Dev" />
-  <img src="https://img.shields.io/badge/LIVE_GAMES-3_SPIELBAR-7C3AED?style=for-the-badge&labelColor=0D061C&logo=githubpages&logoColor=F0ABFC" alt="3 Spielbare Games" />
+  <img src="https://img.shields.io/badge/LIVE_GAMES-3_SPIELBAR-7C3AED?style=for-the-badge&labelColor=0D061C&logo=html5&logoColor=F0ABFC" alt="3 Spielbare Games" />
   <a href="https://github.com/Frenzydevil16?tab=followers"><img src="https://img.shields.io/github/followers/Frenzydevil16?label=Follower&style=for-the-badge&color=9333EA&labelColor=0D061C&logo=github&logoColor=F0ABFC" alt="GitHub Follower" /></a>
   <a href="https://github.com/Frenzydevil16?tab=repositories"><img src="https://img.shields.io/github/stars/Frenzydevil16?affiliations=OWNER&label=Stars&style=for-the-badge&color=C026D3&labelColor=0D061C&logo=github&logoColor=F0ABFC" alt="GitHub Stars" /></a>
 </p>
@@ -24,7 +24,7 @@
 <h2 align="center">🎮 Meine Spiele — Direkt im Browser spielen</h2>
 
 <p align="center">
-  <a href="https://frenzydevil16.github.io/find-the-right-meow/" target="_blank"><img src="./assets/game-meow.svg" alt="Find the Right Meow – Jetzt spielen" width="98%" /></a>
+  <a href="https://frenzydevil16.github.io/find-the-right-meow/" target="_blank"><img src="./assets/game-meow.svg?v=2" alt="Find the Right Meow – Jetzt spielen" width="98%" /></a>
 </p>
 
 <p align="center">
