@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 26" width="900" height="26" fill="none">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#9333EA" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#E879F9" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#9333EA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .pulse { animation: pulseGlow 3s ease-in-out infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="20" y="12" width="860" height="2" rx="1" fill="url(#lineGrad)" filter="url(#glow)" class="pulse"/>
+  <!-- Center 4-point star -->
+  <path d="M450 2 L453 10 L461 13 L453 16 L450 24 L447 16 L439 13 L447 10 Z" fill="#E879F9" filter="url(#glow)" class="pulse"/>
+  <!-- Side pixel diamonds -->
+  <rect x="406" y="10" width="6" height="6" rx="1" transform="rotate(45 409 13)" fill="#A855F7" opacity="0.9"/>
+  <rect x="488" y="10" width="6" height="6" rx="1" transform="rotate(45 491 13)" fill="#A855F7" opacity="0.9"/>
+  <rect x="372" y="11" width="4" height="4" rx="0.5" fill="#7C3AED" opacity="0.7"/>
+  <rect x="524" y="11" width="4" height="4" rx="0.5" fill="#7C3AED" opacity="0.7"/>
+</svg>

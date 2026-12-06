@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 192" width="880" height="192" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="880" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D061C"/>
+      <stop offset="55%" stop-color="#170B30"/>
+      <stop offset="100%" stop-color="#110724"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="880" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="178" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#C026D3"/>
+    </linearGradient>
+    <radialGradient id="catGlow" cx="110" cy="108" r="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .float { animation: floatY 3.6s ease-in-out infinite; }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="877" height="189" rx="20" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="2"/>
+  <circle cx="110" cy="108" r="95" fill="url(#catGlow)"/>
+
+  <!-- Artwork box on left: Neon peeking black cat matching banner mascot -->
+  <g transform="translate(26, 24)">
+    <rect x="0" y="0" width="166" height="144" rx="16" fill="#090414" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="1.5"/>
+    <!-- Decorative pastel grid hints behind cat -->
+    <rect x="16" y="16" width="26" height="26" rx="6" fill="#A855F7" fill-opacity="0.16" stroke="#A855F7" stroke-opacity="0.35"/>
+    <rect x="48" y="16" width="26" height="26" rx="6" fill="#E879F9" fill-opacity="0.14" stroke="#E879F9" stroke-opacity="0.3"/>
+    <rect x="124" y="16" width="26" height="26" rx="6" fill="#7C3AED" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.35"/>
+    <path d="M137 22 L139 27 L144 29 L139 31 L137 36 L135 31 L130 29 L135 27 Z" fill="#E879F9"/>
+
+    <!-- Cute stylized neon cat -->
+    <g class="float">
+      <!-- Ears -->
+      <path d="M40 76 L34 38 L66 56 Z" fill="#130924" stroke="#C084FC" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M43 68 L40 47 L58 58 Z" fill="#9333EA" fill-opacity="0.6"/>
+      <path d="M126 76 L132 38 L100 56 Z" fill="#130924" stroke="#C084FC" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M123 68 L126 47 L108 58 Z" fill="#9333EA" fill-opacity="0.6"/>
+      <!-- Head -->
+      <ellipse cx="83" cy="86" rx="47" ry="38" fill="#130924" stroke="#C084FC" stroke-width="2.4"/>
+      <!-- Glowing violet eyes -->
+      <ellipse cx="64" cy="86" rx="10" ry="11" fill="#C084FC" filter="url(#neon)"/>
+      <ellipse cx="66" cy="86" rx="5.5" ry="8.5" fill="#1A0B33"/>
+      <circle cx="62" cy="82" r="2.8" fill="#FFFFFF"/>
+      <ellipse cx="102" cy="86" rx="10" ry="11" fill="#C084FC" filter="url(#neon)"/>
+      <ellipse cx="100" cy="86" rx="5.5" ry="8.5" fill="#1A0B33"/>
+      <circle cx="98" cy="82" r="2.8" fill="#FFFFFF"/>
+      <!-- Nose & smile -->
+      <polygon points="83,96 79,92 87,92" fill="#E879F9"/>
+      <path d="M76 101 Q83 106 90 101" stroke="#C084FC" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <!-- Paws -->
+      <ellipse cx="52" cy="126" rx="16" ry="11" fill="#130924" stroke="#A855F7" stroke-width="2.2"/>
+      <ellipse cx="114" cy="126" rx="16" ry="11" fill="#130924" stroke="#A855F7" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- Featured badge -->
+  <rect x="216" y="24" width="132" height="24" rx="12" fill="#3B0764" stroke="#E879F9" stroke-width="1"/>
+  <text x="282" y="40" text-anchor="middle" class="t" font-size="11" font-weight="800" letter-spacing="1.2" fill="#F5D0FE">★ NEUESTES SPIEL</text>
+
+  <!-- Title & Description -->
+  <text x="216" y="80" class="t" font-size="26" font-weight="800" fill="#FFFFFF">Find the Right Meow</text>
+  <text x="216" y="106" class="t" font-size="14" font-weight="400" fill="#DDD6FE">
+    Kawaii-Meowdoku Katzen-Logikrätsel mit virtuellem Katzenzimmer (MY CAT),
+  </text>
+  <text x="216" y="126" class="t" font-size="14" font-weight="400" fill="#C4B5FD">
+    12 sammelbaren Katzen, Shop mit Accessoires, 5 Umgebungen &amp; 3 Schwierigkeitsgraden.
+  </text>
+
+  <!-- Tech tags -->
+  <g transform="translate(216, 144)">
+    <rect x="0" y="0" width="90" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="45" y="16" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#D8B4FE">JavaScript</text>
+
+    <rect x="98" y="0" width="76" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="136" y="16" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#D8B4FE">HTML5</text>
+
+    <rect x="182" y="0" width="66" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="215" y="16" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#D8B4FE">CSS3</text>
+
+    <rect x="256" y="0" width="112" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="312" y="16" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#D8B4FE">Logik-Puzzle</text>
+  </g>
+
+  <!-- Play Button -->
+  <g transform="translate(674, 72)">
+    <rect x="0" y="0" width="178" height="46" rx="23" fill="url(#btnGrad)" filter="url(#neon)"/>
+    <text x="89" y="28" text-anchor="middle" class="t" font-size="14" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">▶ JETZT SPIELEN</text>
+  </g>
+</svg>

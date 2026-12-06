@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 222" width="432" height="222" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="432" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D061C"/>
+      <stop offset="100%" stop-color="#170B30"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="432" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="50%" stop-color="#D946EF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="148" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#C026D3"/>
+    </linearGradient>
+    <radialGradient id="eggGlow" cx="56" cy="56" r="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .pulse { animation: eggPulse 2.8s ease-in-out infinite; }
+      @keyframes eggPulse { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="429" height="219" rx="18" fill="url(#bg)" stroke="url(#border)" stroke-width="1.8"/>
+
+  <!-- Icon badge top-left: Cracked Neon Egg -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="76" height="76" rx="16" fill="#090414" stroke="#7C3AED" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="38" cy="40" r="34" fill="url(#eggGlow)"/>
+    <!-- Egg shape -->
+    <path d="M38 14 C25 14 18 32 18 45 C18 58 27 64 38 64 C49 64 58 58 58 45 C58 32 51 14 38 14 Z" fill="#1A0C36" stroke="#E879F9" stroke-width="2.2"/>
+    <!-- Glowing crack -->
+    <path d="M25 36 L34 42 L31 48 L43 44 L48 50 L54 45" stroke="#F0ABFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" class="pulse"/>
+    <!-- Sparkles -->
+    <path d="M63 14 L64.5 18 L68.5 19.5 L64.5 21 L63 25 L61.5 21 L57.5 19.5 L61.5 18 Z" fill="#E879F9"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="114" y="47" class="t" font-size="21" font-weight="800" fill="#FFFFFF">Crack the Egg</text>
+  <text x="114" y="70" class="t" font-size="13" font-weight="700" fill="#E879F9">10.000 Klicks · Epic Drop</text>
+  <rect x="114" y="79" width="128" height="20" rx="10" fill="#2A114F" stroke="#9333EA" stroke-width="1"/>
+  <text x="178" y="93" text-anchor="middle" class="t" font-size="10.5" font-weight="700" fill="#E9D5FF">Godot 4 · Clicker</text>
+
+  <!-- Description -->
+  <text x="22" y="124" class="t" font-size="13" fill="#DDD6FE">
+    Knacke das Ei in 14 Riss-Stufen, sammle Slimes in 6
+  </text>
+  <text x="22" y="143" class="t" font-size="13" fill="#C4B5FD">
+    Seltenheiten (Common–Mythic) &amp; schalte Upgrades frei.
+  </text>
+
+  <!-- Footer row: Tags + Play button -->
+  <g transform="translate(22, 166)">
+    <rect x="0" y="8" width="76" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="38" y="24" text-anchor="middle" class="t" font-size="11" font-weight="700" fill="#D8B4FE">GDScript</text>
+
+    <rect x="84" y="8" width="70" height="24" rx="8" fill="#1E103B" stroke="#7C3AED" stroke-width="1"/>
+    <text x="119" y="24" text-anchor="middle" class="t" font-size="11" font-weight="700" fill="#D8B4FE">WebGL2</text>
+
+    <rect x="240" y="0" width="148" height="38" rx="19" fill="url(#btn)" filter="url(#glow)"/>
+    <text x="314" y="24" text-anchor="middle" class="t" font-size="13" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">▶ SPIELEN</text>
+  </g>
+</svg>
