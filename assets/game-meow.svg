@@ -75,11 +75,11 @@
 
   <!-- Title & Description -->
   <text x="216" y="80" class="t" font-size="26" font-weight="800" fill="#FFFFFF">Find the Right Meow</text>
-  <text x="216" y="106" class="t" font-size="14" font-weight="400" fill="#DDD6FE">
-    Kawaii-Meowdoku Katzen-Logikrätsel mit virtuellem Katzenzimmer (MY CAT),
+  <text x="216" y="106" class="t" font-size="13.8" font-weight="400" fill="#DDD6FE">
+    Kawaii-Meowdoku Katzen-Logikrätsel mit virtuellem
   </text>
-  <text x="216" y="126" class="t" font-size="14" font-weight="400" fill="#C4B5FD">
-    12 sammelbaren Katzen, Shop mit Accessoires, 5 Umgebungen &amp; 3 Schwierigkeitsgraden.
+  <text x="216" y="126" class="t" font-size="13.8" font-weight="400" fill="#C4B5FD">
+    Katzenzimmer (MY CAT), 12 Katzen, Shop &amp; 5 Welten.
   </text>
 
   <!-- Tech tags -->
